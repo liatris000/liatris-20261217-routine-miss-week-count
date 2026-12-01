@@ -1,0 +1,1146 @@
+[
+ {
+  "number": 1,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-28T01:13:52Z",
+  "merged_at": "2026-04-28T03:12:32Z",
+  "closed_at": "2026-04-28T03:12:32Z"
+ },
+ {
+  "number": 2,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-28T01:16:29Z",
+  "merged_at": null,
+  "closed_at": "2026-04-28T08:56:06Z"
+ },
+ {
+  "number": 3,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-28T02:11:47Z",
+  "merged_at": "2026-04-28T02:18:13Z",
+  "closed_at": "2026-04-28T02:18:13Z"
+ },
+ {
+  "number": 4,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-28T02:12:53Z",
+  "merged_at": null,
+  "closed_at": "2026-04-28T08:56:02Z"
+ },
+ {
+  "number": 5,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-28T02:59:12Z",
+  "merged_at": null,
+  "closed_at": "2026-04-28T08:56:11Z"
+ },
+ {
+  "number": 6,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-28T03:10:39Z",
+  "merged_at": "2026-04-28T03:12:31Z",
+  "closed_at": "2026-04-28T03:12:31Z"
+ },
+ {
+  "number": 7,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-28T03:15:38Z",
+  "merged_at": "2026-04-28T03:24:33Z",
+  "closed_at": "2026-04-28T03:24:33Z"
+ },
+ {
+  "number": 8,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-28T03:17:22Z",
+  "merged_at": null,
+  "closed_at": "2026-04-28T03:24:01Z"
+ },
+ {
+  "number": 9,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-28T03:33:51Z",
+  "merged_at": "2026-04-28T03:35:04Z",
+  "closed_at": "2026-04-28T03:35:04Z"
+ },
+ {
+  "number": 10,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-28T08:36:18Z",
+  "merged_at": "2026-04-28T08:38:29Z",
+  "closed_at": "2026-04-28T08:38:29Z"
+ },
+ {
+  "number": 11,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-28T08:54:29Z",
+  "merged_at": "2026-04-28T08:55:44Z",
+  "closed_at": "2026-04-28T08:55:44Z"
+ },
+ {
+  "number": 12,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-29T00:49:17Z",
+  "merged_at": null,
+  "closed_at": "2026-04-29T09:56:46Z"
+ },
+ {
+  "number": 13,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-29T10:11:50Z",
+  "merged_at": "2026-04-29T10:13:02Z",
+  "closed_at": "2026-04-29T10:13:02Z"
+ },
+ {
+  "number": 14,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-29T11:03:32Z",
+  "merged_at": "2026-04-29T11:06:52Z",
+  "closed_at": "2026-04-29T11:06:52Z"
+ },
+ {
+  "number": 15,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-29T11:26:19Z",
+  "merged_at": "2026-04-29T11:26:31Z",
+  "closed_at": "2026-04-29T11:26:31Z"
+ },
+ {
+  "number": 16,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-29T11:34:44Z",
+  "merged_at": null,
+  "closed_at": "2026-04-29T11:36:16Z"
+ },
+ {
+  "number": 17,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-30T00:12:44Z",
+  "merged_at": null,
+  "closed_at": "2026-04-30T05:58:20Z"
+ },
+ {
+  "number": 18,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-30T00:17:20Z",
+  "merged_at": null,
+  "closed_at": "2026-04-30T05:58:16Z"
+ },
+ {
+  "number": 19,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-30T05:06:55Z",
+  "merged_at": "2026-04-30T05:42:28Z",
+  "closed_at": "2026-04-30T05:42:28Z"
+ },
+ {
+  "number": 20,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-30T06:10:54Z",
+  "merged_at": "2026-04-30T06:12:27Z",
+  "closed_at": "2026-04-30T06:12:27Z"
+ },
+ {
+  "number": 21,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-30T07:49:29Z",
+  "merged_at": "2026-04-30T08:30:47Z",
+  "closed_at": "2026-04-30T08:30:47Z"
+ },
+ {
+  "number": 22,
+  "title": "[Day 1/3 WIP]",
+  "state": "closed",
+  "created_at": "2026-04-30T08:37:39Z",
+  "merged_at": null,
+  "closed_at": "2026-04-30T15:06:13Z"
+ },
+ {
+  "number": 23,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-30T14:58:15Z",
+  "merged_at": "2026-04-30T14:59:23Z",
+  "closed_at": "2026-04-30T14:59:23Z"
+ },
+ {
+  "number": 24,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-30T15:24:41Z",
+  "merged_at": "2026-04-30T15:25:51Z",
+  "closed_at": "2026-04-30T15:25:51Z"
+ },
+ {
+  "number": 25,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-30T15:39:09Z",
+  "merged_at": "2026-04-30T15:42:08Z",
+  "closed_at": "2026-04-30T15:42:09Z"
+ },
+ {
+  "number": 26,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-04-30T15:51:25Z",
+  "merged_at": "2026-05-02T07:16:34Z",
+  "closed_at": "2026-05-02T07:16:34Z"
+ },
+ {
+  "number": 27,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-30T16:00:18Z",
+  "merged_at": "2026-04-30T16:08:05Z",
+  "closed_at": "2026-04-30T16:08:05Z"
+ },
+ {
+  "number": 28,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-30T16:35:46Z",
+  "merged_at": "2026-04-30T16:35:59Z",
+  "closed_at": "2026-04-30T16:35:59Z"
+ },
+ {
+  "number": 29,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-04-30T16:48:35Z",
+  "merged_at": "2026-04-30T16:48:50Z",
+  "closed_at": "2026-04-30T16:48:50Z"
+ },
+ {
+  "number": 30,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-05-01T00:47:18Z",
+  "merged_at": null,
+  "closed_at": "2026-05-01T16:51:12Z"
+ },
+ {
+  "number": 31,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-05-02T00:11:48Z",
+  "merged_at": null,
+  "closed_at": "2026-05-02T07:16:11Z"
+ },
+ {
+  "number": 32,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-05-02T06:13:22Z",
+  "merged_at": "2026-05-02T06:19:22Z",
+  "closed_at": "2026-05-02T06:19:22Z"
+ },
+ {
+  "number": 33,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-05-02T07:25:37Z",
+  "merged_at": "2026-05-02T07:41:48Z",
+  "closed_at": "2026-05-02T07:41:48Z"
+ },
+ {
+  "number": 34,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-05-02T07:52:06Z",
+  "merged_at": "2026-05-02T08:42:27Z",
+  "closed_at": "2026-05-02T08:42:27Z"
+ },
+ {
+  "number": 35,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-05-02T13:00:24Z",
+  "merged_at": "2026-05-02T13:12:21Z",
+  "closed_at": "2026-05-02T13:12:21Z"
+ },
+ {
+  "number": 36,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-05-02T13:20:51Z",
+  "merged_at": "2026-05-02T13:23:44Z",
+  "closed_at": "2026-05-02T13:23:44Z"
+ },
+ {
+  "number": 37,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-05-03T00:31:45Z",
+  "merged_at": null,
+  "closed_at": "2026-05-03T03:18:12Z"
+ },
+ {
+  "number": 38,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-05-04T00:45:08Z",
+  "merged_at": "2026-06-03T06:49:07Z",
+  "closed_at": "2026-06-03T06:49:07Z"
+ },
+ {
+  "number": 39,
+  "title": "[Day 2/3 WIP]",
+  "state": "closed",
+  "created_at": "2026-05-11T00:09:45Z",
+  "merged_at": null,
+  "closed_at": "2026-06-11T15:38:22Z"
+ },
+ {
+  "number": 40,
+  "title": "[Day 2/3 WIP]",
+  "state": "closed",
+  "created_at": "2026-05-18T00:24:46Z",
+  "merged_at": "2026-06-03T06:48:59Z",
+  "closed_at": "2026-06-03T06:48:59Z"
+ },
+ {
+  "number": 41,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-05-25T00:11:39Z",
+  "merged_at": "2026-06-03T06:48:41Z",
+  "closed_at": "2026-06-03T06:48:41Z"
+ },
+ {
+  "number": 42,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-06-08T00:18:13Z",
+  "merged_at": "2026-06-10T13:38:36Z",
+  "closed_at": "2026-06-10T13:38:37Z"
+ },
+ {
+  "number": 43,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-06-15T00:09:33Z",
+  "merged_at": "2026-06-17T00:22:34Z",
+  "closed_at": "2026-06-17T00:22:34Z"
+ },
+ {
+  "number": 44,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-06-22T00:12:17Z",
+  "merged_at": "2026-06-25T23:03:26Z",
+  "closed_at": "2026-06-25T23:03:26Z"
+ },
+ {
+  "number": 45,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-06-29T00:10:21Z",
+  "merged_at": "2026-07-01T14:59:16Z",
+  "closed_at": "2026-07-01T14:59:16Z"
+ },
+ {
+  "number": 46,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-06-29T09:32:59Z",
+  "merged_at": "2026-06-30T20:34:24Z",
+  "closed_at": "2026-06-30T20:34:24Z"
+ },
+ {
+  "number": 47,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-06-30T20:27:20Z",
+  "merged_at": "2026-06-30T20:29:59Z",
+  "closed_at": "2026-06-30T20:29:59Z"
+ },
+ {
+  "number": 48,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-06-30T20:44:26Z",
+  "merged_at": "2026-06-30T20:45:19Z",
+  "closed_at": "2026-06-30T20:45:19Z"
+ },
+ {
+  "number": 49,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-06-30T21:06:05Z",
+  "merged_at": "2026-06-30T21:07:50Z",
+  "closed_at": "2026-06-30T21:07:50Z"
+ },
+ {
+  "number": 52,
+  "title": "[Day 2/3 WIP]",
+  "state": "closed",
+  "created_at": "2026-07-06T00:07:14Z",
+  "merged_at": null,
+  "closed_at": "2026-07-12T09:25:58Z"
+ },
+ {
+  "number": 53,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-07-07T16:20:29Z",
+  "merged_at": "2026-07-07T16:26:28Z",
+  "closed_at": "2026-07-07T16:26:28Z"
+ },
+ {
+  "number": 54,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-07-13T00:28:17Z",
+  "merged_at": "2026-07-21T14:16:01Z",
+  "closed_at": "2026-07-21T14:16:01Z"
+ },
+ {
+  "number": 55,
+  "title": "[Day 1/3 WIP]",
+  "state": "closed",
+  "created_at": "2026-07-20T00:13:39Z",
+  "merged_at": null,
+  "closed_at": "2026-07-21T14:12:44Z"
+ },
+ {
+  "number": 57,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-07-21T16:08:03Z",
+  "merged_at": "2026-07-21T16:10:39Z",
+  "closed_at": "2026-07-21T16:10:39Z"
+ },
+ {
+  "number": 58,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-07-21T16:09:20Z",
+  "merged_at": "2026-07-21T16:10:43Z",
+  "closed_at": "2026-07-21T16:10:43Z"
+ },
+ {
+  "number": 59,
+  "title": "[Day 2/3 WIP]",
+  "state": "closed",
+  "created_at": "2026-08-03T00:15:48Z",
+  "merged_at": null,
+  "closed_at": "2026-08-10T22:54:33Z"
+ },
+ {
+  "number": 60,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-08-04T10:08:14Z",
+  "merged_at": null,
+  "closed_at": "2026-08-10T23:24:17Z"
+ },
+ {
+  "number": 61,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-08-10T23:02:16Z",
+  "merged_at": "2026-08-10T23:05:07Z",
+  "closed_at": "2026-08-10T23:05:07Z"
+ },
+ {
+  "number": 62,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-08-10T23:11:07Z",
+  "merged_at": "2026-08-10T23:15:57Z",
+  "closed_at": "2026-08-10T23:15:57Z"
+ },
+ {
+  "number": 63,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-08-10T23:18:28Z",
+  "merged_at": "2026-08-10T23:23:10Z",
+  "closed_at": "2026-08-10T23:23:10Z"
+ },
+ {
+  "number": 64,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-08-10T23:22:57Z",
+  "merged_at": "2026-08-10T23:23:36Z",
+  "closed_at": "2026-08-10T23:23:36Z"
+ },
+ {
+  "number": 65,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-08-10T23:56:43Z",
+  "merged_at": "2026-08-10T23:57:09Z",
+  "closed_at": "2026-08-10T23:57:09Z"
+ },
+ {
+  "number": 66,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-08-11T00:05:19Z",
+  "merged_at": null,
+  "closed_at": "2026-08-11T05:58:18Z"
+ },
+ {
+  "number": 67,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-08-11T05:56:53Z",
+  "merged_at": "2026-08-11T05:57:09Z",
+  "closed_at": "2026-08-11T05:57:09Z"
+ },
+ {
+  "number": 68,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-08-11T06:00:19Z",
+  "merged_at": "2026-08-11T06:00:34Z",
+  "closed_at": "2026-08-11T06:00:34Z"
+ },
+ {
+  "number": 69,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-08-11T06:11:29Z",
+  "merged_at": "2026-08-11T06:11:51Z",
+  "closed_at": "2026-08-11T06:11:51Z"
+ },
+ {
+  "number": 70,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-08-17T00:17:08Z",
+  "merged_at": "2026-08-19T15:02:23Z",
+  "closed_at": "2026-08-19T15:02:23Z"
+ },
+ {
+  "number": 71,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-08-18T02:21:09Z",
+  "merged_at": "2026-08-18T04:25:16Z",
+  "closed_at": "2026-08-18T04:25:16Z"
+ },
+ {
+  "number": 72,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-08-24T00:12:44Z",
+  "merged_at": "2026-08-26T00:19:32Z",
+  "closed_at": "2026-08-26T00:19:32Z"
+ },
+ {
+  "number": 73,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-08-24T09:44:36Z",
+  "merged_at": "2026-08-24T10:47:46Z",
+  "closed_at": "2026-08-24T10:47:46Z"
+ },
+ {
+  "number": 74,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-08-31T00:12:39Z",
+  "merged_at": "2026-09-02T01:17:08Z",
+  "closed_at": "2026-09-02T01:17:08Z"
+ },
+ {
+  "number": 75,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-06T14:45:47Z",
+  "merged_at": "2026-09-06T15:25:27Z",
+  "closed_at": "2026-09-06T15:25:27Z"
+ },
+ {
+  "number": 76,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-06T15:43:01Z",
+  "merged_at": "2026-09-06T15:46:47Z",
+  "closed_at": "2026-09-06T15:46:47Z"
+ },
+ {
+  "number": 77,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-06T15:47:11Z",
+  "merged_at": "2026-09-06T15:47:50Z",
+  "closed_at": "2026-09-06T15:47:50Z"
+ },
+ {
+  "number": 78,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-06T16:14:37Z",
+  "merged_at": "2026-09-06T16:16:18Z",
+  "closed_at": "2026-09-06T16:16:18Z"
+ },
+ {
+  "number": 79,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-06T17:00:43Z",
+  "merged_at": "2026-09-06T17:01:02Z",
+  "closed_at": "2026-09-06T17:01:02Z"
+ },
+ {
+  "number": 80,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-09-07T00:10:11Z",
+  "merged_at": "2026-09-09T07:21:55Z",
+  "closed_at": "2026-09-09T07:21:55Z"
+ },
+ {
+  "number": 81,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-07T02:59:45Z",
+  "merged_at": "2026-09-07T03:00:38Z",
+  "closed_at": "2026-09-07T03:00:38Z"
+ },
+ {
+  "number": 82,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-07T03:32:23Z",
+  "merged_at": "2026-09-07T03:37:54Z",
+  "closed_at": "2026-09-07T03:37:54Z"
+ },
+ {
+  "number": 83,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-13T23:55:33Z",
+  "merged_at": "2026-09-14T02:06:12Z",
+  "closed_at": "2026-09-14T02:06:12Z"
+ },
+ {
+  "number": 84,
+  "title": "[Day 1/3 WIP]",
+  "state": "closed",
+  "created_at": "2026-09-14T00:10:57Z",
+  "merged_at": null,
+  "closed_at": "2026-09-14T04:25:17Z"
+ },
+ {
+  "number": 85,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-14T04:00:33Z",
+  "merged_at": "2026-09-14T04:24:50Z",
+  "closed_at": "2026-09-14T04:24:50Z"
+ },
+ {
+  "number": 86,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-14T04:29:51Z",
+  "merged_at": "2026-09-14T04:48:23Z",
+  "closed_at": "2026-09-14T04:48:23Z"
+ },
+ {
+  "number": 87,
+  "title": "[Day 1/3 WIP]",
+  "state": "closed",
+  "created_at": "2026-09-14T04:30:04Z",
+  "merged_at": null,
+  "closed_at": "2026-09-14T04:49:30Z"
+ },
+ {
+  "number": 88,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-09-14T04:41:54Z",
+  "merged_at": "2026-09-16T01:03:56Z",
+  "closed_at": "2026-09-16T01:03:57Z"
+ },
+ {
+  "number": 89,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-14T04:51:01Z",
+  "merged_at": "2026-09-14T04:57:38Z",
+  "closed_at": "2026-09-14T04:57:38Z"
+ },
+ {
+  "number": 90,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-14T04:52:05Z",
+  "merged_at": "2026-09-14T04:59:56Z",
+  "closed_at": "2026-09-14T04:59:56Z"
+ },
+ {
+  "number": 91,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-14T05:05:58Z",
+  "merged_at": "2026-09-14T05:36:30Z",
+  "closed_at": "2026-09-14T05:36:30Z"
+ },
+ {
+  "number": 92,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-15T00:21:45Z",
+  "merged_at": "2026-09-16T01:04:44Z",
+  "closed_at": "2026-09-16T01:04:44Z"
+ },
+ {
+  "number": 93,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-20T17:45:32Z",
+  "merged_at": "2026-09-20T17:51:46Z",
+  "closed_at": "2026-09-20T17:51:46Z"
+ },
+ {
+  "number": 94,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-20T17:53:37Z",
+  "merged_at": "2026-09-20T17:55:18Z",
+  "closed_at": "2026-09-20T17:55:18Z"
+ },
+ {
+  "number": 95,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-09-21T00:11:03Z",
+  "merged_at": "2026-09-24T05:57:47Z",
+  "closed_at": "2026-09-24T05:57:47Z"
+ },
+ {
+  "number": 96,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-09-28T00:14:08Z",
+  "merged_at": "2026-09-30T01:43:22Z",
+  "closed_at": "2026-09-30T01:43:22Z"
+ },
+ {
+  "number": 97,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-09-29T01:32:07Z",
+  "merged_at": "2026-09-29T02:13:25Z",
+  "closed_at": "2026-09-29T02:13:25Z"
+ },
+ {
+  "number": 98,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-10-02T05:24:16Z",
+  "merged_at": "2026-10-02T05:40:44Z",
+  "closed_at": "2026-10-02T05:40:44Z"
+ },
+ {
+  "number": 99,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-10-03T00:58:34Z",
+  "merged_at": "2026-10-04T13:23:32Z",
+  "closed_at": "2026-10-04T13:23:32Z"
+ },
+ {
+  "number": 100,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-10-04T15:22:33Z",
+  "merged_at": "2026-10-04T15:23:39Z",
+  "closed_at": "2026-10-04T15:23:39Z"
+ },
+ {
+  "number": 101,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-10-05T00:16:37Z",
+  "merged_at": "2026-10-07T09:41:55Z",
+  "closed_at": "2026-10-07T09:41:55Z"
+ },
+ {
+  "number": 102,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-10-06T14:46:03Z",
+  "merged_at": "2026-10-06T14:46:50Z",
+  "closed_at": "2026-10-06T14:46:50Z"
+ },
+ {
+  "number": 103,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-10-06T15:40:27Z",
+  "merged_at": "2026-10-06T15:43:16Z",
+  "closed_at": "2026-10-06T15:43:16Z"
+ },
+ {
+  "number": 104,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-10-11T18:21:35Z",
+  "merged_at": "2026-10-11T18:22:11Z",
+  "closed_at": "2026-10-11T18:22:11Z"
+ },
+ {
+  "number": 105,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-10-12T00:17:19Z",
+  "merged_at": "2026-10-14T01:14:37Z",
+  "closed_at": "2026-10-14T01:14:37Z"
+ },
+ {
+  "number": 106,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-10-17T07:56:10Z",
+  "merged_at": "2026-10-17T08:36:40Z",
+  "closed_at": "2026-10-17T08:36:40Z"
+ },
+ {
+  "number": 107,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-10-18T14:37:55Z",
+  "merged_at": "2026-10-18T14:46:35Z",
+  "closed_at": "2026-10-18T14:46:35Z"
+ },
+ {
+  "number": 108,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-10-19T00:17:04Z",
+  "merged_at": "2026-10-21T00:48:03Z",
+  "closed_at": "2026-10-21T00:48:03Z"
+ },
+ {
+  "number": 109,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-10-24T20:58:10Z",
+  "merged_at": "2026-10-24T21:04:49Z",
+  "closed_at": "2026-10-24T21:04:49Z"
+ },
+ {
+  "number": 110,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-10-25T01:18:28Z",
+  "merged_at": "2026-10-29T03:06:40Z",
+  "closed_at": "2026-10-29T03:06:40Z"
+ },
+ {
+  "number": 111,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-10-25T23:53:46Z",
+  "merged_at": "2026-10-26T07:01:21Z",
+  "closed_at": "2026-10-26T07:01:21Z"
+ },
+ {
+  "number": 112,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-10-29T03:33:11Z",
+  "merged_at": "2026-10-29T05:17:59Z",
+  "closed_at": "2026-10-29T05:18:00Z"
+ },
+ {
+  "number": 113,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-10-31T08:13:23Z",
+  "merged_at": "2026-10-31T08:45:58Z",
+  "closed_at": "2026-10-31T08:45:58Z"
+ },
+ {
+  "number": 114,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-11-02T00:15:10Z",
+  "merged_at": "2026-11-06T16:36:31Z",
+  "closed_at": "2026-11-06T16:36:31Z"
+ },
+ {
+  "number": 115,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-02T04:54:54Z",
+  "merged_at": "2026-11-02T04:58:42Z",
+  "closed_at": "2026-11-02T04:58:42Z"
+ },
+ {
+  "number": 116,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-06T17:19:14Z",
+  "merged_at": "2026-11-06T17:49:02Z",
+  "closed_at": "2026-11-06T17:49:02Z"
+ },
+ {
+  "number": 117,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-06T17:30:59Z",
+  "merged_at": "2026-11-06T17:31:58Z",
+  "closed_at": "2026-11-06T17:31:58Z"
+ },
+ {
+  "number": 118,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-06T17:51:50Z",
+  "merged_at": "2026-11-06T18:07:51Z",
+  "closed_at": "2026-11-06T18:07:51Z"
+ },
+ {
+  "number": 119,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-06T18:02:00Z",
+  "merged_at": "2026-11-06T18:15:31Z",
+  "closed_at": "2026-11-06T18:15:31Z"
+ },
+ {
+  "number": 120,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-06T18:10:34Z",
+  "merged_at": "2026-11-06T18:15:57Z",
+  "closed_at": "2026-11-06T18:15:57Z"
+ },
+ {
+  "number": 121,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-06T18:14:39Z",
+  "merged_at": "2026-11-06T18:16:53Z",
+  "closed_at": "2026-11-06T18:16:53Z"
+ },
+ {
+  "number": 122,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-06T18:17:56Z",
+  "merged_at": "2026-11-06T18:19:17Z",
+  "closed_at": "2026-11-06T18:19:17Z"
+ },
+ {
+  "number": 123,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-07T01:41:09Z",
+  "merged_at": "2026-11-07T03:56:06Z",
+  "closed_at": "2026-11-07T03:56:06Z"
+ },
+ {
+  "number": 124,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-07T05:54:38Z",
+  "merged_at": "2026-11-07T05:55:26Z",
+  "closed_at": "2026-11-07T05:55:26Z"
+ },
+ {
+  "number": 125,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-07T05:55:21Z",
+  "merged_at": "2026-11-07T06:35:41Z",
+  "closed_at": "2026-11-07T06:35:41Z"
+ },
+ {
+  "number": 126,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-07T05:57:03Z",
+  "merged_at": "2026-11-07T06:35:48Z",
+  "closed_at": "2026-11-07T06:35:48Z"
+ },
+ {
+  "number": 127,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-07T05:58:04Z",
+  "merged_at": "2026-11-07T06:35:57Z",
+  "closed_at": "2026-11-07T06:35:57Z"
+ },
+ {
+  "number": 128,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-07T06:00:49Z",
+  "merged_at": "2026-11-07T06:47:57Z",
+  "closed_at": "2026-11-07T06:47:57Z"
+ },
+ {
+  "number": 129,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-07T07:31:55Z",
+  "merged_at": "2026-11-07T11:24:36Z",
+  "closed_at": "2026-11-07T11:24:36Z"
+ },
+ {
+  "number": 130,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-07T07:36:32Z",
+  "merged_at": "2026-11-07T11:22:43Z",
+  "closed_at": "2026-11-07T11:22:43Z"
+ },
+ {
+  "number": 131,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-07T07:42:31Z",
+  "merged_at": "2026-11-07T11:00:46Z",
+  "closed_at": "2026-11-07T11:00:46Z"
+ },
+ {
+  "number": 132,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-08T01:09:34Z",
+  "merged_at": "2026-11-08T05:13:07Z",
+  "closed_at": "2026-11-08T05:13:07Z"
+ },
+ {
+  "number": 133,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-09T01:29:11Z",
+  "merged_at": "2026-11-09T12:32:35Z",
+  "closed_at": "2026-11-09T12:32:35Z"
+ },
+ {
+  "number": 134,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-11-09T12:39:42Z",
+  "merged_at": "2026-11-11T17:04:33Z",
+  "closed_at": "2026-11-11T17:04:34Z"
+ },
+ {
+  "number": 135,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-09T13:36:55Z",
+  "merged_at": "2026-11-09T13:40:29Z",
+  "closed_at": "2026-11-09T13:40:29Z"
+ },
+ {
+  "number": 136,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-09T15:23:35Z",
+  "merged_at": "2026-11-09T15:24:25Z",
+  "closed_at": "2026-11-09T15:24:25Z"
+ },
+ {
+  "number": 137,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-11T16:58:29Z",
+  "merged_at": "2026-11-11T17:06:35Z",
+  "closed_at": "2026-11-11T17:06:35Z"
+ },
+ {
+  "number": 138,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-11T17:08:31Z",
+  "merged_at": "2026-11-12T01:24:00Z",
+  "closed_at": "2026-11-12T01:24:00Z"
+ },
+ {
+  "number": 139,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-11-16T00:13:24Z",
+  "merged_at": "2026-11-19T03:46:26Z",
+  "closed_at": "2026-11-19T03:46:26Z"
+ },
+ {
+  "number": 140,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-21T08:17:39Z",
+  "merged_at": "2026-11-21T12:12:33Z",
+  "closed_at": "2026-11-21T12:12:33Z"
+ },
+ {
+  "number": 141,
+  "title": "[Day 3/3 Ready for Review]",
+  "state": "closed",
+  "created_at": "2026-11-23T00:13:40Z",
+  "merged_at": "2026-11-25T00:38:59Z",
+  "closed_at": "2026-11-25T00:38:59Z"
+ },
+ {
+  "number": 142,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-23T16:28:36Z",
+  "merged_at": "2026-11-23T16:30:19Z",
+  "closed_at": "2026-11-23T16:30:19Z"
+ },
+ {
+  "number": 143,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-28T07:34:10Z",
+  "merged_at": "2026-11-28T09:13:16Z",
+  "closed_at": "2026-11-28T09:13:16Z"
+ },
+ {
+  "number": 144,
+  "title": "[Day 1/3 WIP]",
+  "state": "open",
+  "created_at": "2026-11-30T00:13:23Z",
+  "merged_at": null,
+  "closed_at": null
+ },
+ {
+  "number": 145,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-30T03:10:11Z",
+  "merged_at": "2026-11-30T06:28:25Z",
+  "closed_at": "2026-11-30T06:28:25Z"
+ },
+ {
+  "number": 146,
+  "title": "(記事以外)",
+  "state": "closed",
+  "created_at": "2026-11-30T16:59:03Z",
+  "merged_at": "2026-11-30T16:59:47Z",
+  "closed_at": "2026-11-30T16:59:48Z"
+ }
+]
